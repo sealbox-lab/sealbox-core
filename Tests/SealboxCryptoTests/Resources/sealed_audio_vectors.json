@@ -1,0 +1,991 @@
+{
+ "origem": "gerado por project/sealbox/SealboxKit/verify/internal/audioaac (go test ./internal/audioaac -run TestArquivoIgualAoGerador -update), nunca editado à mão; spec-audio-compor §16.3.2 e §16.3.3: as entradas da lista de configurações (a v1 do sonda-aac-2.tsv, pelo gerar) e os vetores com o veredito do Parse do Go (\"aceito\" ou a regra); pacotes sintéticos",
+ "orcamento": 1336000,
+ "entradas": [
+  {
+   "codec": 1,
+   "taxa": 1,
+   "taxaHz": 24000,
+   "bitrate": 32000,
+   "atraso": 2112,
+   "quadrosPorPacote": 1024,
+   "pacoteMax": 768,
+   "cookie": "03808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "m": 8016000,
+   "nMax": 7832
+  }
+ ],
+ "casos": [
+  {
+   "nome": "amostras-0",
+   "prefixo": "0101010000000008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "5",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "amostras-1",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 1,
+   "nPacotes": 3
+  },
+  {
+   "nome": "amostras-M",
+   "prefixo": "010101007a508008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 7831,
+     "byte": 90
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 23545,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 8016000,
+   "nPacotes": 7831
+  },
+  {
+   "nome": "amostras-M+1",
+   "prefixo": "010101007a508108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 7831,
+     "byte": 90
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 23545,
+   "veredito": "12a",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "amostras-ffffffff",
+   "prefixo": "010101ffffffff08400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "12a",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-max",
+   "prefixo": "010101007a508008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 7832,
+     "byte": 90
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 23548,
+   "veredito": "10",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-max+1",
+   "prefixo": "010101007a508008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 7833,
+     "byte": 90
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 23551,
+   "veredito": "12a'",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-max+1-lixo-depois",
+   "prefixo": "010101007a508008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 7832,
+     "byte": 90
+    }
+   ],
+   "sufixo": "0000",
+   "tamanho": 23550,
+   "veredito": "12a'",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-max-pacote-alem-do-fim",
+   "prefixo": "010101007a508008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 7831,
+     "byte": 90
+    }
+   ],
+   "sufixo": "03005a5a5a5a5a5a5a5a5a5a",
+   "tamanho": 23557,
+   "veredito": "9",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "a2-13B",
+   "prefixo": "010101056f93c008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 13,
+     "vezes": 89063,
+     "byte": 90
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1335997,
+   "veredito": "12a",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "pacote-0",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 5,
+     "vezes": 1,
+     "byte": 176
+    }
+   ],
+   "sufixo": "00000005b0b0b0b0b0",
+   "tamanho": 68,
+   "veredito": "8",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "pacote-1",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 3,
+     "byte": 177
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 61,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 1,
+   "nPacotes": 3
+  },
+  {
+   "nome": "pacote-768",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 768,
+     "vezes": 3,
+     "byte": 178
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 2362,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 1,
+   "nPacotes": 3
+  },
+  {
+   "nome": "pacote-769",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 5,
+     "vezes": 1,
+     "byte": 179
+    },
+    {
+     "comprimento": 769,
+     "vezes": 1,
+     "byte": 179
+    },
+    {
+     "comprimento": 5,
+     "vezes": 1,
+     "byte": 179
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 837,
+   "veredito": "8",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "pacote-ffff",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 5,
+     "vezes": 2,
+     "byte": 180
+    }
+   ],
+   "sufixo": "ffffb4b4b4",
+   "tamanho": 71,
+   "veredito": "8",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "cookie-ffffffff",
+   "prefixo": "010101000000010840ffffffff03808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "7",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "regra1-vazio",
+   "prefixo": "",
+   "pacotes": [],
+   "sufixo": "",
+   "tamanho": 0,
+   "veredito": "1",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "regra1-12B",
+   "prefixo": "010101000000010840000000",
+   "pacotes": [],
+   "sufixo": "",
+   "tamanho": 12,
+   "veredito": "1",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "formato-00",
+   "prefixo": "0001010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "2",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "formato-02",
+   "prefixo": "0201010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "2",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "formato-ff",
+   "prefixo": "ff01010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "2",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "codec-00",
+   "prefixo": "0100010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "3",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "codec-02",
+   "prefixo": "0102010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "3",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "taxa-00",
+   "prefixo": "0101000000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "4",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "taxa-02",
+   "prefixo": "0101020000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "4",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "atraso-0",
+   "prefixo": "0101010000000100000000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "6",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "atraso-2111",
+   "prefixo": "01010100000001083f0000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "6",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "atraso-2113",
+   "prefixo": "0101010000000108410000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "6",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "cookie-vazio",
+   "prefixo": "01010100000001084000000000",
+   "pacotes": [],
+   "sufixo": "",
+   "tamanho": 13,
+   "veredito": "7",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "cookie-38",
+   "prefixo": "0101010000000108400000002603808080220000000480808014401400180000007d0000007d00058080800213080680808001",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1210,
+   "veredito": "7",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "cookie-40",
+   "prefixo": "0101010000000108400000002803808080220000000480808014401400180000007d0000007d000580808002130806808080010200",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1212,
+   "veredito": "7",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "cookie-byte-trocado",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000ff7d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "7",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "cookie-passa-do-fim",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000",
+   "pacotes": [],
+   "sufixo": "",
+   "tamanho": 32,
+   "veredito": "7",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "sobra-1-byte",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "00",
+   "tamanho": 1212,
+   "veredito": "9",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "sobra-comprimento-sem-dados",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "0005a4a4",
+   "tamanho": 1215,
+   "veredito": "9",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "pacote-alem-do-fim",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    }
+   ],
+   "sufixo": "0300a3a3a3a3a3a3a3a3a3a3",
+   "tamanho": 453,
+   "veredito": "9",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "sem-pacotes",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [],
+   "sufixo": "",
+   "tamanho": 52,
+   "veredito": "10",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-menos-1",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 441,
+   "veredito": "10",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-mais-1",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    },
+    {
+     "comprimento": 7,
+     "vezes": 1,
+     "byte": 164
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1220,
+   "veredito": "10",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-exato-960",
+   "prefixo": "010101000003c008400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 960,
+   "nPacotes": 3
+  },
+  {
+   "nome": "n-961-com-3",
+   "prefixo": "010101000003c108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "10",
+   "entrada": -1,
+   "amostras": 0,
+   "nPacotes": 0
+  },
+  {
+   "nome": "n-961-com-4",
+   "prefixo": "010101000003c108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    },
+    {
+     "comprimento": 7,
+     "vezes": 1,
+     "byte": 164
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1220,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 961,
+   "nPacotes": 4
+  },
+  {
+   "nome": "entrada-0",
+   "prefixo": "0101010000000108400000002703808080220000000480808014401400180000007d0000007d0005808080021308068080800102",
+   "pacotes": [
+    {
+     "comprimento": 1,
+     "vezes": 1,
+     "byte": 161
+    },
+    {
+     "comprimento": 384,
+     "vezes": 1,
+     "byte": 162
+    },
+    {
+     "comprimento": 768,
+     "vezes": 1,
+     "byte": 163
+    }
+   ],
+   "sufixo": "",
+   "tamanho": 1211,
+   "veredito": "aceito",
+   "entrada": 0,
+   "amostras": 1,
+   "nPacotes": 3
+  }
+ ]
+}

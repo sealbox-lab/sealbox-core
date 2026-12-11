@@ -1,0 +1,272 @@
+{
+ "origem": "gerado por project/sealbox/SealboxKit/verify/internal/pairingsas (go test ./internal/pairingsas -run TestFileMatchesTheGenerator -update) com crypto/sha3 da biblioteca padrão do Go, nunca editado à mão; formula da spec TASK-76 v2.6, 76.3.2: commitment = SHA3-256(LP(label) || LP(encodedRoot) || LP(inviteID) || LP(r) || LP(nonce)); s = rA xor rB (9 bytes); indices = 7 grupos de 10 bits dos 70 bits baixos de s; words = lista de 1024 palavras (wordlist-en1024.txt)",
+ "label": "Sealbox v1 pareamento compromisso",
+ "commits": [
+  {
+   "id": "raiz-1-byte",
+   "encodedRoot": "11",
+   "inviteID": "505152535455565758595a5b5c5d5e5f",
+   "r": "010203040506070809",
+   "nonce": "909192939495969798999a9b9c9d9e9f",
+   "commitment": "86e8d2907e9dab64c825fd59053ad5a3dea9e39de30ea91f30f1161e52d9a759"
+  },
+  {
+   "id": "raiz-32-bytes",
+   "encodedRoot": "202326292c2f3235383b3e4144474a4d505356595c5f6265686b6e7174777a7d",
+   "inviteID": "606162636465666768696a6b6c6d6e6f",
+   "r": "070c11161b20252a2f",
+   "nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+   "commitment": "64457fa889c2eb69b149542509f79c0a2dcec4bd5f5570c3ec5f0d696d629d57"
+  },
+  {
+   "id": "raiz-33-bytes",
+   "encodedRoot": "30353a3f44494e53585d62676c71767b80858a8f94999ea3a8adb2b7bcc1c6cbd0",
+   "inviteID": "707172737475767778797a7b7c7d7e7f",
+   "r": "004346494c4f525558",
+   "nonce": "b0b7bec5ccd3dae1e8eff6fd040b1219",
+   "commitment": "2e3783f0e6374ffaf346109f6a6d53c2888615044a753ea4c71c85e120c0a77a"
+  },
+  {
+   "id": "raiz-1990-bytes",
+   "encodedRoot": "050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3bac1c8cfd6dde4ebf2f900070e151c232a31383f464d545b626970777e858c939aa1a8afb6bdc4cbd2d9e0e7eef5fc030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a6168",
+   "inviteID": "808182838485868788898a8b8c8d8e8f",
+   "r": "212c37424d58636e79",
+   "nonce": "c0cddae7f4010e1b2835424f5c697683",
+   "commitment": "c87ef7f04c8e5a00162d298c1e0e632483b64fd549d6788dad7862e96b0e1817"
+  },
+  {
+   "id": "r-70-bits-em-1",
+   "encodedRoot": "4445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b",
+   "inviteID": "909192939495969798999a9b9c9d9e9f",
+   "r": "3fffffffffffffffff",
+   "nonce": "d0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+   "commitment": "e8005f3b017ca57124760bdb6cfd9a228f07f0698af722fce82df034c5b5c8ec"
+  },
+  {
+   "id": "r-e-nonce-zero",
+   "encodedRoot": "55565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c",
+   "inviteID": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+   "r": "000000000000000000",
+   "nonce": "00000000000000000000000000000000",
+   "commitment": "85cc9c6e63fb484bd334f83575f06050f848af2bf0a07a7dbb5b5835c1addc1c"
+  }
+ ],
+ "sas": [
+  {
+   "id": "zero",
+   "rA": "000000000000000000",
+   "rB": "000000000000000000",
+   "s": "000000000000000000",
+   "indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "words": [
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus"
+   ]
+  },
+  {
+   "id": "70-bits-em-1",
+   "rA": "3fffffffffffffffff",
+   "rB": "000000000000000000",
+   "s": "3fffffffffffffffff",
+   "indices": [
+    1023,
+    1023,
+    1023,
+    1023,
+    1023,
+    1023,
+    1023
+   ],
+   "words": [
+    "zips",
+    "zips",
+    "zips",
+    "zips",
+    "zips",
+    "zips",
+    "zips"
+   ]
+  },
+  {
+   "id": "so-o-bit-mais-baixo",
+   "rA": "000000000000000000",
+   "rB": "000000000000000001",
+   "s": "000000000000000001",
+   "indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "words": [
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abide"
+   ]
+  },
+  {
+   "id": "so-o-bit-69",
+   "rA": "200000000000000000",
+   "rB": "000000000000000000",
+   "s": "200000000000000000",
+   "indices": [
+    512,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "words": [
+    "idly",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus"
+   ]
+  },
+  {
+   "id": "iguais-dao-zero",
+   "rA": "121920272e353c434a",
+   "rB": "121920272e353c434a",
+   "s": "000000000000000000",
+   "indices": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "words": [
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus",
+    "abacus"
+   ]
+  },
+  {
+   "id": "complementares",
+   "rA": "2a55aa55aa55aa55aa",
+   "rB": "15aa55aa55aa55aa55",
+   "s": "3fffffffffffffffff",
+   "indices": [
+    1023,
+    1023,
+    1023,
+    1023,
+    1023,
+    1023,
+    1023
+   ],
+   "words": [
+    "zips",
+    "zips",
+    "zips",
+    "zips",
+    "zips",
+    "zips",
+    "zips"
+   ]
+  },
+  {
+   "id": "sequencia-1",
+   "rA": "010203040506070809",
+   "rB": "008386898c8f929598",
+   "s": "0181858d8989959d91",
+   "indices": [
+    24,
+    97,
+    397,
+    550,
+    153,
+    359,
+    401
+   ],
+   "words": [
+    "aloft",
+    "bauble",
+    "flinch",
+    "kindly",
+    "canola",
+    "erased",
+    "fondly"
+   ]
+  },
+  {
+   "id": "sequencia-2",
+   "rA": "33445566778899aabb",
+   "rB": "0f2c496683a0bddaf7",
+   "s": "3c681c00f42824704c",
+   "indices": [
+    966,
+    519,
+    0,
+    976,
+    642,
+    284,
+    76
+   ],
+   "words": [
+    "timid",
+    "ion",
+    "abacus",
+    "twine",
+    "neatly",
+    "dilute",
+    "baboon"
+   ]
+  },
+  {
+   "id": "sequencia-3",
+   "rA": "3a597897b6d5f41332",
+   "rB": "3e83888d92979ca1a6",
+   "s": "04daf01a244268b294",
+   "indices": [
+    77,
+    700,
+    26,
+    145,
+    38,
+    556,
+    660
+   ],
+   "words": [
+    "backer",
+    "paving",
+    "aloof",
+    "caddie",
+    "anime",
+    "kudos",
+    "oblong"
+   ]
+  }
+ ]
+}

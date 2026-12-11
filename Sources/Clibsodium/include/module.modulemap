@@ -1,0 +1,7 @@
+module Clibsodium {
+    // Expõe SÓ a API pública (sodium.h e o que ele inclui), não os headers internos
+    // include/sodium/private/*.h — que não são auto-suficientes fora da compilação dos .c
+    // (o umbrella-directory automático do SPM os arrastava e quebrava o module build).
+    header "sodium.h"
+    export *
+}

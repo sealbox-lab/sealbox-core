@@ -1,0 +1,14 @@
+Sealbox cryptographic core
+
+Copyright (c) 2026 SEALBOX LAB LTDA (CNPJ 67.222.361/0001-53), São Paulo, Brazil.
+
+License. This software is licensed under the PolyForm Strict License 1.0.0 (see LICENSE, whose text is unmodified).
+The statements below are the licensor's, placed beside the license; they do not change its text.
+
+Trademarks. The "Sealbox" name, the Sealbox logos and any other trademark, trade name or branding of the licensor are not
+licensed to you, whether for identification or any other purpose.
+
+Contributions. This repository does not accept contributions. Code, patches or suggestions sent to the licensor are not
+incorporated into the software and grant the sender no rights. Reports of security flaws are welcome (see SECURITY.md).
+
+Third-party material (the libsodium source, the EFF and BIP-39 word lists) stays under its own license, and the test vectors (from IETF documents, Project Wycheproof, NIST, python-mnemonic and the Argon2 reference implementation) are credited to their sources. See THIRD_PARTY.
